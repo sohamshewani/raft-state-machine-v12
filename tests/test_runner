@@ -1,0 +1,16 @@
+import unittest
+
+from test_raft import TestRaft
+from test_state_machine import TestStateMachine
+from test_leader_election import TestLeaderElection
+from test_log_compaction import TestLogCompaction
+
+if __name__ == '__main__':
+    suite = unittest.TestSuite([
+        unittest.makeSuite(TestRaft),
+        unittest.makeSuite(TestStateMachine),
+        unittest.makeSuite(TestLeaderElection),
+        unittest.makeSuite(TestLogCompaction)
+    ])
+    runner = unittest.TextTestRunner()
+    runner.run(suite)

@@ -1,0 +1,1 @@
+This directory should contain the main application code for the raft-state-machine. Since the raft and state machine are already split into separate modules, the main entry point will likely be in a separate file, possibly named `main.py`. However, as this is a placeholder, the actual content is not provided.
